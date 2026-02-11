@@ -55,7 +55,7 @@ A Bash script (`monitoring.sh`) runs at startup and every 10 minutes via cron. I
 - SSH Manual — https://man.openbsd.org/sshd_config
 - UFW Documentation — https://help.ubuntu.com/community/UFW
 - AppArmor Documentation — https://wiki.debian.org/AppArmor
-- AI Usage:consulted for guidance on how to setup the virtual machine.
+- AI Usage : consulted for guidance on how to setup the virtual machine.
 
 
 ## Design Choices
@@ -99,6 +99,3 @@ Encrypted LVM volumes were used to allow flexible resizing and protect stored da
 ### VirtualBox vs UTM
 - VirtualBox: cross‑platform and widely documented
 - UTM: optimized mainly for macOS environments
-
-
-
